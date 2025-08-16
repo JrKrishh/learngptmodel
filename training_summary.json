@@ -1,0 +1,12 @@
+{
+  "total_subjects": 4,
+  "trained_adapters": 4,
+  "adapters": {
+    "mathematics_10": "adapters/mathematics_10.lora",
+    "mathematics_9": "adapters/mathematics_9.lora",
+    "science_10": "adapters/science_10.lora",
+    "science_9": "adapters/science_9.lora"
+  },
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "training_date": "2025-08-16 20:51:59.768472"
+}

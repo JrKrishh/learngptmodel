@@ -1,0 +1,57 @@
+{
+  "total_subjects": 4,
+  "total_examples": 108,
+  "subjects": {
+    "mathematics_9": {
+      "examples": 30,
+      "difficulties": [
+        "medium",
+        "easy",
+        "hard"
+      ],
+      "types": [
+        "example"
+      ]
+    },
+    "mathematics_10": {
+      "examples": 30,
+      "difficulties": [
+        "medium",
+        "easy",
+        "hard"
+      ],
+      "types": [
+        "example"
+      ]
+    },
+    "science_9": {
+      "examples": 24,
+      "difficulties": [
+        "medium",
+        "easy",
+        "hard"
+      ],
+      "types": [
+        "example"
+      ]
+    },
+    "science_10": {
+      "examples": 24,
+      "difficulties": [
+        "medium",
+        "easy",
+        "hard"
+      ],
+      "types": [
+        "example"
+      ]
+    }
+  },
+  "files_created": [
+    "training_data\\all_subjects.json",
+    "training_data\\mathematics_10.json",
+    "training_data\\mathematics_9.json",
+    "training_data\\science_10.json",
+    "training_data\\science_9.json"
+  ]
+}

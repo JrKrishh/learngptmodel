@@ -1,0 +1,302 @@
+[
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Solve: x² - 5x + 6 = 0\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Factorize the quadratic equation\n\n**Solution Outline:**\n1. x² - 5x + 6 = (x - 2)(x - 3) = 0, so x = 2 or x = 3\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Find the value of x: 2x + 3 = 11\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Isolate the variable x\n\n**Solution Outline:**\n1. 2x + 3 = 11 → 2x = 8 → x = 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Simplify: (x + 2)²\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula (a + b)² = a² + 2ab + b²\n\n**Solution Outline:**\n1. (x + 2)² = x² + 4x + 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Area and Perimeter\nGrade: 10\n\nProblem: Find the area of a triangle with base 6 cm and height 8 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the area formula for triangles\n\n**Solution Outline:**\n1. Area = ½ × base × height = ½ × 6 × 8 = 24 cm²\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Area and Perimeter",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Area and Perimeter\nGrade: 10\n\nProblem: Calculate the perimeter of a rectangle with length 10 cm and width 5 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the perimeter formula for rectangles\n\n**Solution Outline:**\n1. Perimeter = 2(l + w) = 2(10 + 5) = 30 cm\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Area and Perimeter",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (easy level)). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Solve: x² - 5x + 6 = 0\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Factorize the quadratic equation\n\n**Solution Outline:**\n1. x² - 5x + 6 = (x - 2)(x - 3) = 0, so x = 2 or x = 3\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (hard level)). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Solve: x² - 5x + 6 = 0\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Factorize the quadratic equation\n\n**Solution Outline:**\n1. x² - 5x + 6 = (x - 2)(x - 3) = 0, so x = 2 or x = 3\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Basic Concepts\nGrade: 10\n\nProblem: Solve: x² - 5x + 6 = 0\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Factorize the quadratic equation\n\n**Solution Outline:**\n1. x² - 5x + 6 = (x - 2)(x - 3) = 0, so x = 2 or x = 3\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Basic Concepts",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Advanced Applications\nGrade: 10\n\nProblem: Solve: x² - 5x + 6 = 0\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Factorize the quadratic equation\n\n**Solution Outline:**\n1. x² - 5x + 6 = (x - 2)(x - 3) = 0, so x = 2 or x = 3\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Advanced Applications",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Problem Solving\nGrade: 10\n\nProblem: Solve: x² - 5x + 6 = 0\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Factorize the quadratic equation\n\n**Solution Outline:**\n1. x² - 5x + 6 = (x - 2)(x - 3) = 0, so x = 2 or x = 3\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Problem Solving",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (easy level)). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Find the value of x: 2x + 3 = 11\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Isolate the variable x\n\n**Solution Outline:**\n1. 2x + 3 = 11 → 2x = 8 → x = 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (hard level)). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Find the value of x: 2x + 3 = 11\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Isolate the variable x\n\n**Solution Outline:**\n1. 2x + 3 = 11 → 2x = 8 → x = 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Basic Concepts\nGrade: 10\n\nProblem: Find the value of x: 2x + 3 = 11\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Isolate the variable x\n\n**Solution Outline:**\n1. 2x + 3 = 11 → 2x = 8 → x = 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Basic Concepts",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Advanced Applications\nGrade: 10\n\nProblem: Find the value of x: 2x + 3 = 11\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Isolate the variable x\n\n**Solution Outline:**\n1. 2x + 3 = 11 → 2x = 8 → x = 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Advanced Applications",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Problem Solving\nGrade: 10\n\nProblem: Find the value of x: 2x + 3 = 11\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Isolate the variable x\n\n**Solution Outline:**\n1. 2x + 3 = 11 → 2x = 8 → x = 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Problem Solving",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (easy level)). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Simplify: (x + 2)²\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula (a + b)² = a² + 2ab + b²\n\n**Solution Outline:**\n1. (x + 2)² = x² + 4x + 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (hard level)). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Linear Equations\nGrade: 10\n\nProblem: Simplify: (x + 2)²\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula (a + b)² = a² + 2ab + b²\n\n**Solution Outline:**\n1. (x + 2)² = x² + 4x + 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Linear Equations",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Basic Concepts\nGrade: 10\n\nProblem: Simplify: (x + 2)²\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula (a + b)² = a² + 2ab + b²\n\n**Solution Outline:**\n1. (x + 2)² = x² + 4x + 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Basic Concepts",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Advanced Applications\nGrade: 10\n\nProblem: Simplify: (x + 2)²\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula (a + b)² = a² + 2ab + b²\n\n**Solution Outline:**\n1. (x + 2)² = x² + 4x + 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Advanced Applications",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Algebra\nTopic: Problem Solving\nGrade: 10\n\nProblem: Simplify: (x + 2)²\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of linear equations problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula (a + b)² = a² + 2ab + b²\n\n**Solution Outline:**\n1. (x + 2)² = x² + 4x + 4\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar linear equations problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Algebra",
+    "topic": "Problem Solving",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (medium level)). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Area and Perimeter\nGrade: 10\n\nProblem: Find the area of a triangle with base 6 cm and height 8 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the area formula for triangles\n\n**Solution Outline:**\n1. Area = ½ × base × height = ½ × 6 × 8 = 24 cm²\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Area and Perimeter",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (hard level)). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Area and Perimeter\nGrade: 10\n\nProblem: Find the area of a triangle with base 6 cm and height 8 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the area formula for triangles\n\n**Solution Outline:**\n1. Area = ½ × base × height = ½ × 6 × 8 = 24 cm²\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Area and Perimeter",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Basic Concepts\nGrade: 10\n\nProblem: Find the area of a triangle with base 6 cm and height 8 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the area formula for triangles\n\n**Solution Outline:**\n1. Area = ½ × base × height = ½ × 6 × 8 = 24 cm²\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Basic Concepts",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Advanced Applications\nGrade: 10\n\nProblem: Find the area of a triangle with base 6 cm and height 8 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the area formula for triangles\n\n**Solution Outline:**\n1. Area = ½ × base × height = ½ × 6 × 8 = 24 cm²\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Advanced Applications",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Problem Solving\nGrade: 10\n\nProblem: Find the area of a triangle with base 6 cm and height 8 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the area formula for triangles\n\n**Solution Outline:**\n1. Area = ½ × base × height = ½ × 6 × 8 = 24 cm²\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Problem Solving",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (medium level)). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Area and Perimeter\nGrade: 10\n\nProblem: Calculate the perimeter of a rectangle with length 10 cm and width 5 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the perimeter formula for rectangles\n\n**Solution Outline:**\n1. Perimeter = 2(l + w) = 2(10 + 5) = 30 cm\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Area and Perimeter",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10 (hard level)). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Area and Perimeter\nGrade: 10\n\nProblem: Calculate the perimeter of a rectangle with length 10 cm and width 5 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the perimeter formula for rectangles\n\n**Solution Outline:**\n1. Perimeter = 2(l + w) = 2(10 + 5) = 30 cm\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Area and Perimeter",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Basic Concepts\nGrade: 10\n\nProblem: Calculate the perimeter of a rectangle with length 10 cm and width 5 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the perimeter formula for rectangles\n\n**Solution Outline:**\n1. Perimeter = 2(l + w) = 2(10 + 5) = 30 cm\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Basic Concepts",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Advanced Applications\nGrade: 10\n\nProblem: Calculate the perimeter of a rectangle with length 10 cm and width 5 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the perimeter formula for rectangles\n\n**Solution Outline:**\n1. Perimeter = 2(l + w) = 2(10 + 5) = 30 cm\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Advanced Applications",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Mathematics (Grade 10). \n\nSubject: Mathematics\nChapter: Geometry\nTopic: Problem Solving\nGrade: 10\n\nProblem: Calculate the perimeter of a rectangle with length 10 cm and width 5 cm\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this mathematics problem.\n\n**Probing Question:** What type of area and perimeter problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the perimeter formula for rectangles\n\n**Solution Outline:**\n1. Perimeter = 2(l + w) = 2(10 + 5) = 30 cm\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar area and perimeter problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Mathematics",
+    "chapter": "Geometry",
+    "topic": "Problem Solving",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  }
+]

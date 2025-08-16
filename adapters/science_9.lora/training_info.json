@@ -1,0 +1,12 @@
+{
+  "subject": "science_9",
+  "base_model": "Qwen/Qwen2.5-3B-Instruct",
+  "training_examples": 24,
+  "epochs": 2,
+  "learning_rate": 0.0001,
+  "lora_config": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.1
+  }
+}

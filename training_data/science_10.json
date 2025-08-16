@@ -1,0 +1,242 @@
+[
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Physics\nTopic: Motion\nGrade: 10\n\nProblem: What is Newton's second law of motion?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** The law relates force, mass, and acceleration\n\n**Solution Outline:**\n1. F = ma, where F is force, m is mass, and a is acceleration\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Motion",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Physics\nTopic: Motion\nGrade: 10\n\nProblem: Calculate the speed of an object that travels 100 meters in 20 seconds\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula speed = distance/time\n\n**Solution Outline:**\n1. Speed = distance/time = 100/20 = 5 m/s\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Motion",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Chemistry\nTopic: Chemical Reactions\nGrade: 10\n\nProblem: Balance the equation: H₂ + O₂ → H₂O\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Ensure equal number of atoms on both sides\n\n**Solution Outline:**\n1. 2H₂ + O₂ → 2H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Chemical Reactions",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Chemistry\nTopic: Chemical Reactions\nGrade: 10\n\nProblem: What is the chemical formula for water?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Water consists of two hydrogen atoms and one oxygen atom\n\n**Solution Outline:**\n1. H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Chemical Reactions",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10 (easy level)). \n\nSubject: Science\nChapter: Physics\nTopic: Motion\nGrade: 10\n\nProblem: What is Newton's second law of motion?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** The law relates force, mass, and acceleration\n\n**Solution Outline:**\n1. F = ma, where F is force, m is mass, and a is acceleration\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Motion",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10 (hard level)). \n\nSubject: Science\nChapter: Physics\nTopic: Motion\nGrade: 10\n\nProblem: What is Newton's second law of motion?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** The law relates force, mass, and acceleration\n\n**Solution Outline:**\n1. F = ma, where F is force, m is mass, and a is acceleration\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Motion",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Physics\nTopic: Basic Concepts\nGrade: 10\n\nProblem: What is Newton's second law of motion?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** The law relates force, mass, and acceleration\n\n**Solution Outline:**\n1. F = ma, where F is force, m is mass, and a is acceleration\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Basic Concepts",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Physics\nTopic: Advanced Applications\nGrade: 10\n\nProblem: What is Newton's second law of motion?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** The law relates force, mass, and acceleration\n\n**Solution Outline:**\n1. F = ma, where F is force, m is mass, and a is acceleration\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Advanced Applications",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Physics\nTopic: Problem Solving\nGrade: 10\n\nProblem: What is Newton's second law of motion?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** The law relates force, mass, and acceleration\n\n**Solution Outline:**\n1. F = ma, where F is force, m is mass, and a is acceleration\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Problem Solving",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10 (easy level)). \n\nSubject: Science\nChapter: Physics\nTopic: Motion\nGrade: 10\n\nProblem: Calculate the speed of an object that travels 100 meters in 20 seconds\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula speed = distance/time\n\n**Solution Outline:**\n1. Speed = distance/time = 100/20 = 5 m/s\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Motion",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10 (hard level)). \n\nSubject: Science\nChapter: Physics\nTopic: Motion\nGrade: 10\n\nProblem: Calculate the speed of an object that travels 100 meters in 20 seconds\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula speed = distance/time\n\n**Solution Outline:**\n1. Speed = distance/time = 100/20 = 5 m/s\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Motion",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Physics\nTopic: Basic Concepts\nGrade: 10\n\nProblem: Calculate the speed of an object that travels 100 meters in 20 seconds\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula speed = distance/time\n\n**Solution Outline:**\n1. Speed = distance/time = 100/20 = 5 m/s\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Basic Concepts",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Physics\nTopic: Advanced Applications\nGrade: 10\n\nProblem: Calculate the speed of an object that travels 100 meters in 20 seconds\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula speed = distance/time\n\n**Solution Outline:**\n1. Speed = distance/time = 100/20 = 5 m/s\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Advanced Applications",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Physics\nTopic: Problem Solving\nGrade: 10\n\nProblem: Calculate the speed of an object that travels 100 meters in 20 seconds\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of motion problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Use the formula speed = distance/time\n\n**Solution Outline:**\n1. Speed = distance/time = 100/20 = 5 m/s\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar motion problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Physics",
+    "topic": "Problem Solving",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10 (medium level)). \n\nSubject: Science\nChapter: Chemistry\nTopic: Chemical Reactions\nGrade: 10\n\nProblem: Balance the equation: H₂ + O₂ → H₂O\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Ensure equal number of atoms on both sides\n\n**Solution Outline:**\n1. 2H₂ + O₂ → 2H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Chemical Reactions",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10 (hard level)). \n\nSubject: Science\nChapter: Chemistry\nTopic: Chemical Reactions\nGrade: 10\n\nProblem: Balance the equation: H₂ + O₂ → H₂O\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Ensure equal number of atoms on both sides\n\n**Solution Outline:**\n1. 2H₂ + O₂ → 2H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Chemical Reactions",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Chemistry\nTopic: Basic Concepts\nGrade: 10\n\nProblem: Balance the equation: H₂ + O₂ → H₂O\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Ensure equal number of atoms on both sides\n\n**Solution Outline:**\n1. 2H₂ + O₂ → 2H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Basic Concepts",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Chemistry\nTopic: Advanced Applications\nGrade: 10\n\nProblem: Balance the equation: H₂ + O₂ → H₂O\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Ensure equal number of atoms on both sides\n\n**Solution Outline:**\n1. 2H₂ + O₂ → 2H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Advanced Applications",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Chemistry\nTopic: Problem Solving\nGrade: 10\n\nProblem: Balance the equation: H₂ + O₂ → H₂O\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Ensure equal number of atoms on both sides\n\n**Solution Outline:**\n1. 2H₂ + O₂ → 2H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Problem Solving",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10 (medium level)). \n\nSubject: Science\nChapter: Chemistry\nTopic: Chemical Reactions\nGrade: 10\n\nProblem: What is the chemical formula for water?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Water consists of two hydrogen atoms and one oxygen atom\n\n**Solution Outline:**\n1. H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Chemical Reactions",
+    "difficulty": "medium",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10 (hard level)). \n\nSubject: Science\nChapter: Chemistry\nTopic: Chemical Reactions\nGrade: 10\n\nProblem: What is the chemical formula for water?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Water consists of two hydrogen atoms and one oxygen atom\n\n**Solution Outline:**\n1. H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Chemical Reactions",
+    "difficulty": "hard",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Chemistry\nTopic: Basic Concepts\nGrade: 10\n\nProblem: What is the chemical formula for water?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Water consists of two hydrogen atoms and one oxygen atom\n\n**Solution Outline:**\n1. H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Basic Concepts",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Chemistry\nTopic: Advanced Applications\nGrade: 10\n\nProblem: What is the chemical formula for water?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Water consists of two hydrogen atoms and one oxygen atom\n\n**Solution Outline:**\n1. H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Advanced Applications",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  },
+  {
+    "prompt": "You are an expert CBSE tutor for Science (Grade 10). \n\nSubject: Science\nChapter: Chemistry\nTopic: Problem Solving\nGrade: 10\n\nProblem: What is the chemical formula for water?\n\nProvide a structured tutoring response with:\n1. A probing question to guide the student's thinking\n2. A helpful hint without giving away the answer\n3. A step-by-step solution outline\n4. A next learning suggestion\n\nResponse:",
+    "response": "Let me help you with this science problem.\n\n**Probing Question:** What type of chemical reactions problem is this? Can you identify the key concepts and formulas that might be relevant?\n\n**Hint:** Water consists of two hydrogen atoms and one oxygen atom\n\n**Solution Outline:**\n1. H₂O\n2. Apply the appropriate method or formula\n3. Verify your answer and check if it makes sense\n\n**Next Suggestion:** Practice similar chemical reactions problems to strengthen your understanding. Try varying the numbers to see how the solution changes.",
+    "subject": "Science",
+    "chapter": "Chemistry",
+    "topic": "Problem Solving",
+    "difficulty": "easy",
+    "type": "example",
+    "grade": "10"
+  }
+]

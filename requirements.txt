@@ -1,0 +1,36 @@
+# Core ML/AI
+torch>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+bitsandbytes>=0.41.0
+peft>=0.4.0
+datasets>=2.14.0
+
+# Vector DB & RAG
+chromadb>=0.4.0
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.0
+
+# Math & Tools
+sympy>=1.12
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Web Framework
+fastapi>=0.100.0
+uvicorn>=0.22.0
+pydantic>=2.0.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+tqdm>=4.65.0
+
+# Optional: For llama.cpp integration
+# llama-cpp-python>=0.2.0
+
+# Optional: For vLLM server
+# vllm>=0.2.0
